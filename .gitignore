@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -22,3 +23,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+=======
+.env
+venv/
+__pycache__/
+>>>>>>> ad5ba68b44036c83d1b3806896858efae5f36607
